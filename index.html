@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="es" class="h-full bg-slate-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Interactiva SENA: Derivados Lácteos - Quesos Frescos</title>
+    <!-- Tailwind CSS para diseño moderno, adaptativo y premium -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons para componentes visuales interactivos y accesibilidad -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Estilos personalizados para animaciones y accesibilidad */
+        .fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Enfoque accesible visible */
+        *:focus-visible {
+            outline: 3px solid #047857;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body class="h-full flex flex-col font-sans text-slate-800 antialiased selection:bg-emerald-200">
+
+    <!-- Header Institucional SENA (Diseño de alta gama) -->
+    <header class="bg-gradient-to-r from-[#39A900] to-[#2E8500] text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3.5 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <!-- Logotipo SENA representado mediante SVG limpio y moderno -->
+                <svg class="w-12 h-12 fill-white" viewBox="0 0 100 100" aria-label="Logo SENA">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="white" stroke-width="4"/>
+                    <path d="M50 15 L25 45 H75 Z" />
+                    <circle cx="50" cy="62" r="10" />
+                    <line x1="25" y1="80" x2="75" y2="80" stroke="white" stroke-width="4" />
+                </svg>
+                <div>
+                    <h1 class="text-lg font-bold tracking-tight">Centro de Gestión Agroempresarial</h1>
+                    <p class="text-xs text-emerald-100 font-medium">Tecnólogo en Control de Calidad en la Industria de Alimentos</p>
+                </div>
+            </div>
+            <!-- Indicador Global de Progreso -->
+            <div class="flex items-center gap-3 w-full sm:w-auto bg-black/15 px-4 py-1.5 rounded-full border border-white/10">
+                <span class="text-xs font-semibold whitespace-nowrap">Progreso General:</span>
+                <div class="w-32 bg-white/20 h-2 rounded-full overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" id="progress-bar-container">
+                    <div id="global-progress" class="bg-yellow-400 h-full w-0 transition-all duration-500"></div>
+                </div>
+                <span id="progress-text" class="text-xs font-bold w-10 text-right">0%</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal Dinámico -->
+    <main class="flex-grow max-w-5xl w-full mx-auto p-4 md:p-6" id="main-container">
+        
+        <!-- ================= MICRO 1: EL RETO ================= -->
+        <section id="micro1" class="fade-in block">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-100">
+                <div class="bg-emerald-700 text-white px-6 py-5 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="zap" class="w-5 h-5 text-yellow-300 animate-pulse"></i>
+                        <span class="text-xs font-bold uppercase tracking-wider bg-emerald-800 px-2.5 py-1 rounded">Micro 1: El Reto (5 min)</span>
+                    </div>
+                    <span class="text-xs font-medium bg-emerald-600 px-3 py-1 rounded-full">Fase de Inducción y Motivación</span>
+                </div>
+                
+                <div class="p-6 md:p-8 space-y-6">
+                    <div class="space-y-2">
+                        <h2 class="text-2xl md:text-3xl font-bold text-slate-800">El Misterio de la Cuajada Débil</h2>
+                        <p class="text-slate-600 leading-relaxed">
+                            Imagina que eres el supervisor de calidad en una planta agroindustrial de quesos frescos del SENA. Hoy se recibieron 1,000 litros de leche de un nuevo proveedor. Al agregar el cuajo y esperar el tiempo estándar, observas que <strong>la cuajada no ha coagulado con la firmeza requerida</strong>; está extremadamente blanda, y al intentar realizar el corte, el suero sale turbio (con pérdida de grasa y proteína). 
+                        </p>
+                    </div>
+
+                    <!-- ELEMENTO: VIDEO DE CONTEXTUALIZACIÓN -->
+                    <div class="space-y-2">
+                        <h3 class="text-sm font-bold text-slate-700 flex items-center gap-2">
+                            <i data-lucide="play-circle" class="w-5 h-5 text-emerald-600"></i>
+                            Video de Apoyo: Práctica de Planta de Quesos Frescos
+                        </h3>
+                        <div class="rounded-xl overflow-hidden shadow-lg border border-slate-200 bg-slate-950">
+                            <video controls class="w-full h-auto aspect-video object-cover">
+                                <source src="Videos/videoplayback.mp4" type="video/mp4">
+                                Tu navegador no soporta la reproducción de video local en formato MP4. Por favor, verifica la ruta del archivo.
+                            </video>
+                        </div>
+                    </div>
+
+                    <!-- ELEMENTO: IMAGEN DE APOYO DEBAJO DEL VIDEO -->
+                    <div class="space-y-2">
+                        <h3 class="text-sm font-bold text-slate-700 flex items-center gap-2">
+                            <i data-lucide="image" class="w-5 h-5 text-emerald-600"></i>
+                            Imagen de Apoyo: Estándar de la Cuajada en Tina
+                        </h3>
+                        <div class="rounded-xl overflow-hidden shadow-lg border border-slate-200 bg-white p-2">
+                            <img src="Imagenes/imagen 1.png" alt="" class="w-full h-auto object-cover rounded-lg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1528498033959-1663a8e3381a?auto=format&fit=crop&w=1200&q=80';">
+                        </div>
+                    </div>
+
+                    <!-- CARD DEL DESAFÍO DEL DÍA -->
+                    <div class="bg-amber-50 border-l-4 border-amber-500 rounded-r-lg p-5 flex gap-4" role="alert">
+                        <div class="text-amber-600 flex-shrink-0">
+                            <i data-lucide="alert-triangle" class="w-8 h-8"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <h3 class="text-amber-800 font-bold text-base">Desafío Crítico del Supervisor</h3>
+                            <p class="text-amber-700 text-sm leading-relaxed">
+                                Debes determinar de inmediato qué variable crítica falló (temperatura, dosificación de cuajo, calidad fisicoquímica o acidez de la leche) y cómo aplicar el cálculo del <strong>Factor de Corte (FC)</strong> para salvar el lote de queso fresco antes de perder toda la materia prima.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Activación de Saberes Previos -->
+                    <div class="border border-slate-100 rounded-xl p-5 bg-slate-50/50 space-y-3">
+                        <h4 class="font-bold text-slate-700 flex items-center gap-2">
+                            <i data-lucide="brain" class="w-5 h-5 text-emerald-600"></i>
+                            ¿Qué sabemos de la coagulación láctea?
+                        </h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Sabemos que el cuajo (enzima quimosina) desestabiliza las micelas de caseína de la leche para formar una red tridimensional que atrapa el agua y la grasa. Esto ocurre bajo rangos muy estrechos de temperatura, pH e iones de calcio disponibles.
+                        </p>
+                    </div>
+
+                    <!-- Botón de Navegación -->
+                    <div class="flex justify-end pt-4 border-t border-slate-100">
+                        <button onclick="goToStep('micro2')" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3 rounded-xl shadow-md hover:shadow-lg transition-all flex items-center gap-2 group">
+                            Siguiente: Dominar la Teoría
+                            <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= MICRO 2: EL CONTENIDO ================= -->
+        <section id="micro2" class="fade-in hidden">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-100">
+                <div class="bg-emerald-700 text-white px-6 py-5 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="book-open" class="w-5 h-5 text-yellow-300"></i>
+                        <span class="text-xs font-bold uppercase tracking-wider bg-emerald-800 px-2.5 py-1 rounded">Micro 2: El Contenido (10 min)</span>
+                    </div>
+                    <span class="text-xs font-medium bg-emerald-600 px-3 py-1 rounded-full">Marco Conceptual & Calidad</span>
+                </div>
+
+                <div class="p-6 md:p-8 space-y-6">
+                    <div class="space-y-2">
+                        <h2 class="text-2xl font-bold text-slate-800">Variables Críticas y el Secreto del Factor de Corte (FC)</h2>
+                        <p class="text-slate-600 text-sm">
+                            Haz clic en cada sección interactiva para asimilar los principios de control de calidad para quesos frescos.
+                        </p>
+                    </div>
+
+                    <!-- Sistema de Tabs para Estructurar la Teoría -->
+                    <div class="border border-slate-200 rounded-xl overflow-hidden">
+                        <!-- Botones de la Tab -->
+                        <div class="flex border-b border-slate-200 bg-slate-50" role="tablist">
+                            <button id="tab-btn-1" onclick="switchTab(1)" class="flex-1 py-3 px-4 text-sm font-semibold text-center border-b-2 border-emerald-600 text-emerald-700 bg-white focus:outline-none" role="tab" aria-selected="true" aria-controls="tab-panel-1">
+                                1. Variables Críticas
+                            </button>
+                            <button id="tab-btn-2" onclick="switchTab(2)" class="flex-1 py-3 px-4 text-sm font-semibold text-center border-b-2 border-transparent text-slate-500 hover:text-slate-700 hover:bg-slate-100/50 focus:outline-none" role="tab" aria-selected="false" aria-controls="tab-panel-2">
+                                2. El Factor de Corte (FC)
+                            </button>
+                            <button id="tab-btn-3" onclick="switchTab(3)" class="flex-1 py-3 px-4 text-sm font-semibold text-center border-b-2 border-transparent text-slate-500 hover:text-slate-700 hover:bg-slate-100/50 focus:outline-none" role="tab" aria-selected="false" aria-controls="tab-panel-3">
+                                3. Protocolo Sensorial
+                            </button>
+                        </div>
+
+                        <!-- Paneles de la Tab -->
+                        <!-- Panel 1: Variables Críticas -->
+                        <div id="tab-panel-1" class="p-6 space-y-4 block" role="tabpanel" aria-labelledby="tab-btn-1">
+                            <h3 class="text-lg font-bold text-slate-800">Parámetros Fisicoquímicos y Operacionales</h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-2">
+                                    <div class="flex items-center gap-2 text-emerald-700 font-bold">
+                                        <i data-lucide="thermometer" class="w-5 h-5"></i>
+                                        Temperatura de Coagulación
+                                    </div>
+                                    <p class="text-xs text-slate-600">
+                                        Debe mantenerse estrictamente entre <strong>32°C a 35°C</strong>. Temperaturas inferiores a 30°C debilitan la acción de la enzima, mientras que superiores a 40°C la desnaturalizan.
+                                    </p>
+                                </div>
+                                <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-2">
+                                    <div class="flex items-center gap-2 text-emerald-700 font-bold">
+                                        <i data-lucide="droplet" class="w-5 h-5"></i>
+                                        Acidez de la Leche (pH)
+                                    </div>
+                                    <p class="text-xs text-slate-600">
+                                        El pH ideal se sitúa entre <strong>6.4 y 6.6</strong>. Una leche excesivamente alcalina impedirá la gelificación correcta, y una muy ácida producirá quesos agrios y quebradizos.
+                                    </p>
+                                </div>
+                                <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-2">
+                                    <div class="flex items-center gap-2 text-emerald-700 font-bold">
+                                        <i data-lucide="flask-conical" class="w-5 h-5"></i>
+                                        Cloruro de Calcio (CaCl2)
+                                    </div>
+                                    <p class="text-xs text-slate-600">
+                                        Al pasteurizar la leche se pierde calcio soluble. Se debe dosificar una solución de <strong>15 a 20 gramos por cada 100 litros</strong> de leche para restaurar la firmeza del coágulo.
+                                    </p>
+                                </div>
+                                <div class="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-2">
+                                    <div class="flex items-center gap-2 text-emerald-700 font-bold">
+                                        <i data-lucide="activity" class="w-5 h-5"></i>
+                                        Dosificación de Enzima (Cuajo)
+                                    </div>
+                                    <p class="text-xs text-slate-600">
+                                        La fuerza del cuajo comercial suele ser 1:10.000 (coagula 10.000 veces su volumen). Una sobredosificación otorga un sabor amargo residual al queso terminado.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 2: El Factor de Corte (FC) -->
+                        <div id="tab-panel-2" class="p-6 space-y-4 hidden" role="tabpanel" aria-labelledby="tab-btn-2">
+                            <h3 class="text-lg font-bold text-slate-800">La Ciencia de Determinar el Momento Exacto de Corte</h3>
+                            <p class="text-sm text-slate-600">
+                                Cortar la cuajada antes de tiempo produce pérdidas de sólidos en el suero. Cortarla muy tarde resulta en un desuerado deficiente (queso con exceso de humedad y corta vida útil).
+                            </p>
+                            <div class="p-4 rounded-xl bg-slate-900 text-slate-100 font-mono space-y-3">
+                                <div class="text-emerald-400 font-bold text-sm">// FÓRMULA OFICIAL DE FLOCULACIÓN</div>
+                                <div class="text-lg font-bold text-center py-2 bg-slate-800/80 rounded border border-slate-700">
+                                    Tcorte = Tiempo Floculación &times; FC
+                                </div>
+                                <div class="text-xs space-y-1 text-slate-300">
+                                    <p>• <strong>Tiempo de Floculación:</strong> Minutos transcurridos desde que se adiciona el cuajo hasta que aparecen los primeros grumos finos en la superficie de la leche.</p>
+                                    <p>• <strong>Factor de Corte (FC):</strong> Multiplicador empírico. Para queso fresco tradicional, el FC es típicamente <strong>3.0</strong>.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 3: Protocolo Sensorial -->
+                        <div id="tab-panel-3" class="p-6 space-y-4 hidden" role="tabpanel" aria-labelledby="tab-btn-3">
+                            <h3 class="text-lg font-bold text-slate-800">Evaluación Organoléptica (Escala Hedónica)</h3>
+                            <p class="text-sm text-slate-600">
+                                Según las guías prácticas del SENA, el análisis sensorial califica atributos de <strong>1 (Muy malo) a 5 (Excelente)</strong>:
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                                <div class="p-3 border border-slate-100 rounded-lg bg-slate-50/50">
+                                    <span class="font-bold text-slate-800 block text-sm">Color:</span>
+                                    <span class="text-xs text-slate-600">Blanco brillante homogéneo (sin tonalidades amarillas).</span>
+                                </div>
+                                <div class="p-3 border border-slate-100 rounded-lg bg-slate-50/50">
+                                    <span class="font-bold text-slate-800 block text-sm">Sabor:</span>
+                                    <span class="text-xs text-slate-600">Ligeramente salado, fresco, notas lácteas limpias.</span>
+                                </div>
+                                <div class="p-3 border border-slate-100 rounded-lg bg-slate-50/50">
+                                    <span class="font-bold text-slate-800 block text-sm">Textura:</span>
+                                    <span class="text-xs text-slate-600">Blanda, húmeda, no arenosa, ligeramente elástica.</span>
+                                </div>
+                                <div class="p-3 border border-slate-100 rounded-lg bg-slate-50/50">
+                                    <span class="font-bold text-slate-800 block text-sm">Aroma:</span>
+                                    <span class="text-xs text-slate-600">Lácteo fresco, suave, sin olores amoniacales o rancios.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Directrices y Consejos para el Éxito -->
+                    <div class="p-4 bg-emerald-50 text-emerald-800 border border-emerald-200 rounded-xl flex gap-3">
+                        <i data-lucide="check-circle-2" class="w-6 h-6 text-emerald-600 flex-shrink-0"></i>
+                        <div>
+                            <span class="font-bold text-sm block">Consejo del Instructor SENA:</span>
+                            <span class="text-xs leading-relaxed block">
+                                En la planta de lácteos, asegúrate de añadir siempre el Cloruro de Calcio (CaCl2) antes que el cuajo, y agita vigorosamente durante un minuto para dispersar homogéneamente la enzima antes de dejar la leche en reposo absoluto.
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Botones de Navegación -->
+                    <div class="flex justify-between pt-4 border-t border-slate-100">
+                        <button onclick="goToStep('micro1')" class="border border-slate-300 hover:bg-slate-50 text-slate-600 font-bold px-5 py-2.5 rounded-xl transition-all flex items-center gap-2">
+                            <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                            Volver al Reto
+                        </button>
+                        <button onclick="goToStep('micro3')" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3 rounded-xl shadow-md hover:shadow-lg transition-all flex items-center gap-2 group">
+                            Siguiente: Ir a la Práctica de Planta
+                            <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= MICRO 3: LA APLICACIÓN ================= -->
+        <section id="micro3" class="fade-in hidden">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-100">
+                <div class="bg-emerald-700 text-white px-6 py-5 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="settings" class="w-5 h-5 text-yellow-300"></i>
+                        <span class="text-xs font-bold uppercase tracking-wider bg-emerald-800 px-2.5 py-1 rounded">Micro 3: La Aplicación (10 min)</span>
+                    </div>
+                    <span class="text-xs font-medium bg-emerald-600 px-3 py-1 rounded-full">Control en Tiempo Real</span>
+                </div>
+
+                <div class="p-6 md:p-8 space-y-6">
+                    <div class="space-y-2">
+                        <h2 class="text-2xl font-bold text-slate-800">Simulador de Control de Procesos y Factor de Corte</h2>
+                        <p class="text-slate-600 text-sm">
+                            Ajusta los parámetros para realizar la simulación técnica de la elaboración de queso fresco cuajada y calcular los tiempos óptimos para evitar pérdidas de sólidos en el lactosuero.
+                        </p>
+                    </div>
+
+                    <!-- Layout del Simulador -->
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <!-- Columna de Controles e Inputs -->
+                        <div class="lg:col-span-2 space-y-5 bg-slate-50 p-5 rounded-2xl border border-slate-100">
+                            <h3 class="font-bold text-slate-700 border-b border-slate-200 pb-2">Controles de la Tina Quesera</h3>
+
+                            <div class="space-y-4">
+                                <!-- Deslizador de Temperatura -->
+                                <div class="space-y-1.5">
+                                    <div class="flex justify-between text-sm">
+                                        <label for="temp-control" class="font-semibold text-slate-700 flex items-center gap-1.5">
+                                            <i data-lucide="thermometer" class="w-4 h-4 text-red-500"></i>
+                                            Temperatura de Leche:
+                                        </label>
+                                        <span id="temp-display" class="font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">33°C</span>
+                                    </div>
+                                    <input type="range" id="temp-control" min="20" max="45" value="33" oninput="updateSimulation()" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600">
+                                    <div class="flex justify-between text-[10px] text-slate-400 font-semibold">
+                                        <span>20°C (Frío)</span>
+                                        <span class="text-emerald-600 font-bold">Óptimo (32-35°C)</span>
+                                        <span>45°C (Excesivo)</span>
+                                    </div>
+                                </div>
+
+                                <!-- Deslizador de pH -->
+                                <div class="space-y-1.5">
+                                    <div class="flex justify-between text-sm">
+                                        <label for="ph-control" class="font-semibold text-slate-700 flex items-center gap-1.5">
+                                            <i data-lucide="droplet" class="w-4 h-4 text-blue-500"></i>
+                                            pH de la Leche:
+                                        </label>
+                                        <span id="ph-display" class="font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">6.5</span>
+                                    </div>
+                                    <input type="range" id="ph-control" min="5.0" max="7.5" step="0.1" value="6.5" oninput="updateSimulation()" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600">
+                                    <div class="flex justify-between text-[10px] text-slate-400 font-semibold">
+                                        <span>5.0 (Ácido)</span>
+                                        <span class="text-emerald-600 font-bold">Óptimo (6.4-6.6)</span>
+                                        <span>7.5 (Alcalino)</span>
+                                    </div>
+                                </div>
+
+                                <!-- Entrada de Tiempo de Floculación -->
+                                <div class="space-y-2">
+                                    <label for="floc-time" class="font-semibold text-sm text-slate-700 block">
+                                        Tiempo de Floculación Observado (Minutos):
+                                    </label>
+                                    <div class="flex items-center gap-3">
+                                        <input type="number" id="floc-time" min="5" max="30" value="12" oninput="updateSimulation()" class="w-24 p-2 border border-slate-300 rounded-lg text-center font-bold focus:border-emerald-500 focus:ring-emerald-200 focus:outline-none">
+                                        <span class="text-xs text-slate-500 leading-tight">Minutos hasta la detección del primer grumo en superficie. (Rangos normales: 10-15 min)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Columna de Resultados Técnicos -->
+                        <div class="space-y-4">
+                            <!-- Tarjeta de Estado del Lote -->
+                            <div id="status-card" class="p-5 rounded-2xl text-white text-center space-y-3 transition-colors duration-300">
+                                <h3 class="text-xs uppercase font-bold tracking-wider opacity-85">Estado de la Tina de Coagulación</h3>
+                                <div id="status-icon-container" class="flex justify-center"></div>
+                                <span id="status-text" class="text-xl font-black block">Cargando...</span>
+                                <p id="status-description" class="text-xs opacity-90 leading-relaxed"></p>
+                            </div>
+
+                            <!-- Tarjeta de Resultados Operacionales -->
+                            <div class="bg-white p-5 rounded-2xl border border-slate-200 space-y-4">
+                                <h4 class="font-bold text-slate-700 text-sm border-b pb-2">Cálculos Automatizados</h4>
+                                
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xs font-semibold text-slate-500">Factor de Corte (FC):</span>
+                                    <span class="text-sm font-black text-slate-800 bg-slate-100 px-2 py-0.5 rounded">3.0 (Queso Fresco)</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xs font-semibold text-slate-500">Tiempo de Corte Recomendado:</span>
+                                    <span id="calc-corte-time" class="text-sm font-black text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">36 min</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xs font-semibold text-slate-500">Pérdida de Sólidos Estimada:</span>
+                                    <span id="calc-solids-loss" class="text-xs font-black text-red-600 bg-red-50 px-2 py-0.5 rounded">Baja (&lt;0.5%)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ================= SECCIÓN DE EVALUACIÓN DE DECISIONES TÉCNICAS (ACTUALIZADO A 5 ESCENARIOS) ================= -->
+                    <div class="mt-8 border-t border-slate-200 pt-8 space-y-6">
+                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-800">Taller Aplicativo de Toma de Decisiones en Planta</h3>
+                                <p class="text-xs text-slate-500">Enfréntate a imprevistos en tiempo real y demuestra tu criterio de supervisor.</p>
+                            </div>
+                            <!-- Contenedor Visual de Puntaje de Decisión -->
+                            <div class="bg-emerald-50 text-emerald-800 font-bold px-4 py-2 rounded-xl border border-emerald-100 flex items-center gap-2 shadow-sm text-sm">
+                                <i data-lucide="award" class="w-5 h-5 text-emerald-600"></i>
+                                <span>Puntaje de Gestión: </span>
+                                <span id="decision-score-display" class="font-black text-lg text-emerald-700">0</span>
+                                <span class="text-xs text-emerald-600 font-normal">/ 500 Pts</span>
+                            </div>
+                        </div>
+
+                        <!-- Contenedor donde se inyectan los escenarios de forma aleatoria mediante JS -->
+                        <div id="dynamic-scenarios-container">
+                            <!-- Inyección dinámica de escenarios -->
+                        </div>
+                    </div>
+
+                    <!-- Botones de Navegación -->
+                    <div class="flex justify-between pt-4 border-t border-slate-100">
+                        <button onclick="goToStep('micro2')" class="border border-slate-300 hover:bg-slate-50 text-slate-600 font-bold px-5 py-2.5 rounded-xl transition-all flex items-center gap-2">
+                            <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                            Volver al Contenido
+                        </button>
+                        <button id="btn-practice-done" onclick="goToStep('micro4')" class="bg-slate-300 text-slate-500 font-bold px-6 py-3 rounded-xl transition-all flex items-center gap-2 cursor-not-allowed" disabled>
+                            Siguiente: Evaluación Final
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= MICRO 4: GAMIFICACIÓN Y EVALUACIÓN ================= -->
+        <section id="micro4" class="fade-in hidden">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-100">
+                <div class="bg-emerald-700 text-white px-6 py-5 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="award" class="w-5 h-5 text-yellow-300"></i>
+                        <span class="text-xs font-bold uppercase tracking-wider bg-emerald-800 px-2.5 py-1 rounded">Micro 4: Evaluación y Gamificación (5 min)</span>
+                    </div>
+                    <span class="text-xs font-medium bg-emerald-600 px-3 py-1 rounded-full">Aseguramiento del Desempeño</span>
+                </div>
+
+                <div class="p-6 md:p-8 space-y-6">
+                    <div class="space-y-2">
+                        <h2 class="text-2xl font-bold text-slate-800">Cuestionario Técnico de Competencias Lácteas</h2>
+                        <p class="text-slate-600 text-sm">
+                            Responde correctamente las siguientes preguntas de simulación de situaciones reales para ganar tu insignia de calidad.
+                        </p>
+                    </div>
+
+                    <!-- Panel del Cuestionario -->
+                    <div id="quiz-container" class="space-y-6">
+                        <!-- Pregunta 1 -->
+                        <div class="space-y-3 p-5 rounded-xl border border-slate-200 bg-slate-50/40">
+                            <span class="text-xs font-bold text-emerald-700 uppercase tracking-widest block">Pregunta 1 de 3</span>
+                            <h3 class="text-base font-bold text-slate-800">
+                                Si un lote de leche pasteurizada registra un tiempo de floculación de 14 minutos y estamos procesando un Queso Fresco Cuajada tradicional ($FC=3.0$), ¿cuál debe ser el tiempo total de corte de la cuajada?
+                            </h3>
+                            <div class="grid grid-cols-1 gap-2.5">
+                                <button onclick="answerQuestion(1, 'A')" class="option-btn text-left p-3.5 border border-slate-200 rounded-xl bg-white hover:bg-slate-50 font-medium text-sm transition-all focus:outline-none flex items-center justify-between w-full">
+                                    <span>A. 42 minutos.</span>
+                                    <span class="status-marker"></span>
+                                </button>
+                                <button onclick="answerQuestion(1, 'B')" class="option-btn text-left p-3.5 border border-slate-200 rounded-xl bg-white hover:bg-slate-50 font-medium text-sm transition-all focus:outline-none flex items-center justify-between w-full">
+                                    <span>B. 28 minutos.</span>
+                                    <span class="status-marker"></span>
+                                </button>
+                                <button onclick="answerQuestion(1, 'C')" class="option-btn text-left p-3.5 border border-slate-200 rounded-xl bg-white hover:bg-slate-50 font-medium text-sm transition-all focus:outline-none flex items-center justify-between w-full">
+                                    <span>C. 14 minutos.</span>
+                                    <span class="status-marker"></span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Pregunta 2 -->
+                        <div class="space-y-3 p-5 rounded-xl border border-slate-200 bg-slate-50/40 hidden" id="q2-container">
+                            <span class="text-xs font-bold text-emerald-700 uppercase tracking-widest block">Pregunta 2 de 3</span>
+                            <h3 class="text-base font-bold text-slate-800">
+                                Durante el corte, observas que el suero es excesivamente denso y lechoso (turbio). ¿Qué indica este fenómeno?
+                            </h3>
+                            <div class="grid grid-cols-1 gap-2.5">
+                                <button onclick="answerQuestion(2, 'A')" class="option-btn-2 text-left p-3.5 border border-slate-200 rounded-xl bg-white hover:bg-slate-50 font-medium text-sm transition-all focus:outline-none flex items-center justify-between w-full">
+                                    <span>A. Que la leche poseía un pH excesivamente ácido de 5.5.</span>
+                                    <span class="status-marker-2"></span>
+                                </button>
+                                <button onclick="answerQuestion(2, 'B')" class="option-btn-2 text-left p-3.5 border border-slate-200 rounded-xl bg-white hover:bg-slate-50 font-medium text-sm transition-all focus:outline-none flex items-center justify-between w-full">
+                                    <span>B. Que el coágulo era débil por corte anticipado, perdiendo grasa y caseína en el suero.</span>
+                                    <span class="status-marker-2"></span>
+                                </button>
+                                <button onclick="answerQuestion(2, 'C')" class="option-btn-2 text-left p-3.5 border border-slate-200 rounded-xl bg-white hover:bg-slate-50 font-medium text-sm transition-all focus:outline-none flex items-center justify-between w-full">
+                                    <span>C. Que se dosificó exceso de Cloruro de Calcio ($CaCl_2$).</span>
+                                    <span class="status-marker-2"></span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Pregunta 3 -->
+                        <div class="space-y-3 p-5 rounded-xl border border-slate-200 bg-slate-50/40 hidden" id="q3-container">
+                            <span class="text-xs font-bold text-emerald-700 uppercase tracking-widest block">Pregunta 3 de 3</span>
+                            <h3 class="text-base font-bold text-slate-800">
+                                Al realizar el análisis organoléptico del Queso Fresco elaborado, la textura resulta granulosa y arenosa. ¿Cuál es el factor más probable causante de este defecto?
+                            </h3>
+                            <div class="grid grid-cols-1 gap-2.5">
+                                <button onclick="answerQuestion(3, 'A')" class="option-btn-3 text-left p-3.5 border border-slate-200 rounded-xl bg-white hover:bg-slate-50 font-medium text-sm transition-all focus:outline-none flex items-center justify-between w-full">
+                                    <span>A. Exceso de acidez en la tina láctea (pH por debajo de 6.0).</span>
+                                    <span class="status-marker-3"></span>
+                                </button>
+                                <button onclick="answerQuestion(3, 'B')" class="option-btn-3 text-left p-3.5 border border-slate-200 rounded-xl bg-white hover:bg-slate-50 font-medium text-sm transition-all focus:outline-none flex items-center justify-between w-full">
+                                    <span>B. Temperatura de coagulación mantenida a 33°C.</span>
+                                    <span class="status-marker-3"></span>
+                                </button>
+                                <button onclick="answerQuestion(3, 'C')" class="option-btn-3 text-left p-3.5 border border-slate-200 rounded-xl bg-white hover:bg-slate-50 font-medium text-sm transition-all focus:outline-none flex items-center justify-between w-full">
+                                    <span>C. Bajo contenido de grasa de la leche fresca.</span>
+                                    <span class="status-marker-3"></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botones de Navegación del Paso -->
+                    <div class="flex justify-between pt-4 border-t border-slate-100">
+                        <button onclick="goToStep('micro3')" class="border border-slate-300 hover:bg-slate-50 text-slate-600 font-bold px-5 py-2.5 rounded-xl transition-all flex items-center gap-2">
+                            <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                            Volver al Simulador
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal de Premiación / Logro de Insignia de Competencia Técnica -->
+    <div id="insignia-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-2xl shadow-2xl p-6 md:p-8 max-w-sm w-full text-center space-y-5 border border-slate-100 transform scale-95 transition-all">
+            <div class="flex justify-center">
+                <!-- Insignia Digital mediante un icono estilizado con círculos concéntricos y brillos -->
+                <div class="relative">
+                    <div id="modal-glow" class="absolute inset-0 bg-yellow-400 rounded-full blur-lg opacity-40 animate-pulse"></div>
+                    <div id="modal-badge-container" class="relative bg-gradient-to-tr from-yellow-500 to-amber-300 text-white p-5 rounded-full border-4 border-white shadow-xl">
+                        <i id="modal-icon" data-lucide="award" class="w-14 h-14"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="space-y-2">
+                <span id="modal-subtitle" class="text-xs font-bold text-amber-600 uppercase tracking-widest block">Certificado de Logro</span>
+                <h3 id="modal-title" class="text-xl font-bold text-slate-800">Supervisor de Calidad de Quesos Frescos</h3>
+                <p id="modal-description" class="text-xs text-slate-500 leading-relaxed">
+                    Has respondido con $100\%$ de precisión, identificando las variables críticas de proceso, factores de desuerado y evaluación de la cuajada de acuerdo con la guía oficial del SENA.
+                </p>
+            </div>
+
+            <div id="modal-score-badge" class="bg-amber-50 p-3 rounded-lg border border-amber-100 flex items-center justify-center gap-2 text-xs font-bold text-amber-800">
+                <i data-lucide="trophy" class="w-4 h-4 text-amber-500"></i>
+                <span id="modal-score-text">Puntuación Perfecta: 300 / 300 Pts</span>
+            </div>
+
+            <button onclick="closeModal()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-xl transition-all shadow-md hover:shadow-lg">
+                Excelente, Continuar
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer SENA con Políticas del Sistema de Gestión de Alimentos -->
+    <footer class="bg-slate-900 text-slate-400 py-6 border-t border-slate-800 text-xs mt-auto">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="space-y-1 text-center md:text-left">
+                <p class="font-semibold text-slate-300">Servicio Nacional de Aprendizaje SENA - Dirección de Formación Profesional</p>
+                <p>Programa Tecnológico de Control de Calidad en la Industria de Alimentos</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5"><i data-lucide="shield-check" class="w-4 h-4 text-emerald-500"></i> Inocuidad HACCP</span>
+                <span class="flex items-center gap-1.5"><i data-lucide="award" class="w-4 h-4 text-amber-500"></i> NTC 750</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LOGICA SCRIPT DE CONTROL - PEDAGOGÍA DE GAGNÉ & SIMULACIÓN -->
+    <script>
+        // Variables de estado pedagógico global
+        let score = 0;
+        let decisionScore = 0; // Nueva variable de puntuación para la toma de decisiones en Micro 3
+        let progress = 0;
+        let selectedAnswers = { 1: null, 2: null, 3: null };
+        const correctAnswers = { 1: 'A', 2: 'B', 3: 'A' };
+
+        // Definición técnica del impacto de cada decisión para el feedback de Micro 3 (5 escenarios)
+        const decisionFeedback = {
+            1: {
+                100: '<strong>¡EXCELENTE DECISIÓN! (+100 Pts)</strong>: Al bajar la temperatura a 31°C ralentizas levemente la precipitación enzimática ácida descontrolada. El factor de corte de 2.5 te permite cortar de manera anticipada antes de que las micelas expulsen bruscamente el lactosuero por deshidratación (sinéresis violenta), estabilizando el rendimiento quesero.',
+                50: '<strong>DECISIÓN PARCIAL (+50 Pts)</strong>: Adicionar CaCl₂ incrementa la fuerza iónica de la red de caseína, lo que ayuda a endurecer levemente el coágulo debilitado por el pH de 6.1. No obstante, al no compensar el tiempo ni la temperatura, persiste el riesgo de un encogimiento brusco de la cuajada y pérdida marginal de grasa.',
+                0: '<strong>DECISIÓN CRÍTICA (+0 Pts)</strong>: A 38°C y con agitación mecánica acelerada, promueves la sinéresis ácida descontrolada de las caseínas y la fractura mecánica de los granos. Esto destruirá la red tridimensional del coágulo blando, arrastrando la grasa y las proteínas insolubles en un suero sumamente turbio, arruinando el lote.'
+            },
+            2: {
+                100: '<strong>¡EXCELENTE DECISIÓN! (+100 Pts)</strong>: Ajustar el factor de corte a 3.5 permite que la red del coágulo en formación lenta adquiera la cohesión necesaria a menor velocidad enzimática. Una vez dejes consolidada la red, el calentamiento indirecto restablece gradualmente la temperatura ideal de sinéresis sin agredir la estructura láctea.',
+                50: '<strong>DECISIÓN PARCIAL (+50 Pts)</strong>: Restableces la temperatura del coágulo inmediatamente, pero añadir agua caliente directamente a la tina a 60°C diluye los sólidos solubles y desnaturaliza localmente el cuajo adyacente al punto de vertido, reduciendo el rendimiento quesero global y dejando granos con humedad asimétrica.',
+                0: '<strong>DECISIÓN CRÍTICA (+0 Pts)</strong>: Adicionar más cuajo (proteasa activa) a temperatura subóptima causará una degradación desmedida de las caseínas (proteólisis residual amarga) en lugar de una gelificación estructurada. Cuando la tina se caliente, el queso resultante poseerá un persistente sabor amargo y textura flácida.'
+            },
+            3: {
+                100: '<strong>¡EXCELENTE DECISIÓN! (+100 Pts)</strong>: Detener el rozamiento mecánico de la lira de inmediato interrumpe la molienda del coágulo débil. El reposo de 5 minutos estimula la "auto-cicatrización" de la película de caseína en los bordes de los cubos cortados, impidiendo que los glóbulos de grasa sigan escapando hacia el suero.',
+                50: '<strong>DECISIÓN PARCIAL (+50 Pts)</strong>: Purgar el suero turbio disminuye la pérdida inmediata y la salmuera contrae el grano por diferencia de presión osmótica. Sin embargo, detener el desuerado natural tan pronto dejará exceso de humedad no ligada en el núcleo del grano, lo que causará inestabilidad microbiológica posterior.',
+                0: '<strong>DECISIÓN CRÍTICA (+0 Pts)</strong>: Aumentar la velocidad de agitación sobre una cuajada frágil y desestructurada terminará de moler el coágulo, destruyendo los granos en micro-partículas que no retendrán el suero. El resultado técnico será una tina lechosa irrecuperable y granos de queso arenosos o pastosos.'
+            },
+            4: {
+                100: '<strong>¡EXCELENTE DECISIÓN! (+100 Pts)</strong>: El cloro libre es un potente agente oxidante que altera y desnaturaliza las enzimas del cuajo incluso en cantidades ínfimas de partes por millón. Sanitizar la tina requiere enjuagar concienzudamente y verificar la ausencia de trazas con tiras indicadoras para prevenir que se inhiba el cuajo.',
+                50: '<strong>DECISIÓN PARCIAL (+50 Pts)</strong>: El exceso de cuajo compensará marginalmente las pérdidas de actividad enzimática causadas por la oxidación parcial del cloro, pero los residuos químicos pueden persistir en el queso y el exceso de enzima generará una proteólisis excesiva y notas amargas severas a corto plazo.',
+                0: '<strong>DECISIÓN CRÍTICA (+0 Pts)</strong>: La pasteurización de baja temperatura de la tina de quesos no elimina ni volatiliza los residuos químicos de cloro libre de manera total. Estos inactivarán irreversiblemente la quimosina, impidiendo por completo que la tina de leche coagule adecuadamente.'
+            },
+            5: {
+                100: '<strong>¡EXCELENTE DECISIÓN! (+100 Pts)</strong>: El volumen de suero retenido se controla estrictamente mediante fuerzas físicas y térmicas combinadas. Incrementar el tiempo de agitación del grano y subir ligeramente la temperatura de cocción a 36°C promueve una contracción de la matriz de caseína, expulsando el agua sobrante de manera homogénea.',
+                50: '<strong>DECISIÓN PARCIAL (+50 Pts)</strong>: Duplicar la presión mecánica exprime el suero libre de la periferia, pero compacta excesivamente la corteza del queso bloqueando los poros de drenaje. Esto encierra bolsas de suero ácido en el núcleo del queso, deteriorando el sabor y haciéndolo propenso a mohos.',
+                0: '<strong>DECISIÓN CRÍTICA (+0 Pts)</strong>: Empacar al vacío un queso fresco con suero atrapado libre promueve sinéresis tardía dentro de la bolsa, liberando suero ácido que deteriorará rápidamente el producto a nivel sensorial y facilitará la proliferación de microorganismos anaerobios patógenos.'
+            }
+        };
+
+        // Banco de Escenarios del Micro 3
+        const originalScenarios = [
+            {
+                id: 1,
+                topic: "Tema: Control de pH y Acidez",
+                question: "Justo antes de adicionar el cuajo, el potenciómetro registra una acidez inesperada de pH 6.1 (leche ligeramente ácida) debido a un sobrecalentamiento en el transporte. ¿Qué decisión toma para evitar pérdidas en rendimiento?",
+                options: [
+                    { points: 100, label: "Ajustar Temperatura y FC:", text: "Disminuir la temperatura de adición a 31°C y el factor de corte a 2.5 para realizar el corte de forma anticipada antes de que el coágulo se contraiga en exceso." },
+                    { points: 50, label: "Uso de Cloruro de Calcio:", text: "Adicionar 30g adicionales de Cloruro de Calcio por cada 100L de leche para forzar un coágulo resistente, manteniendo los tiempos estándar del protocolo." },
+                    { points: 0, label: "Forzar Coagulación Térmica:", text: "Elevar la temperatura de la tina a 38°C y aumentar al doble la agitación mecánica para acelerar el cuajado antes de que el pH siga disminuyendo." }
+                ]
+            },
+            {
+                id: 2,
+                topic: "Tema: Caída de Temperatura Crítica",
+                question: "Durante el periodo de reposo de floculación, ocurre un corte imprevisto de energía en las calderas y la temperatura de la leche desciende rápidamente de 33°C a 27°C. ¿Cómo reacciona técnicamente?",
+                options: [
+                    { points: 100, label: "FC Adaptativo y Calentamiento Indirecto:", text: "Monitorear la tina. Esperar a que flocule aplicando un factor de corte adaptativo mayor (FC = 3.5) para compensar la menor temperatura, antes de calentar de forma indirecta." },
+                    { points: 50, label: "Recuperación de Temperatura con Agua:", text: "Adicionar de forma directa un 10% de agua potable caliente a 60°C para estabilizar térmicamente la leche a los 33°C deseados de manera inmediata." },
+                    { points: 0, label: "Redosificación de Enzima Coagulante:", text: "Adicionar inmediatamente otra dosis completa de cuajo para contrarrestar la pérdida de eficiencia enzimática causada por el enfriamiento en la tina." }
+                ]
+            },
+            {
+                id: 3,
+                topic: "Tema: Coágulo Débil y Pérdida de Sólidos",
+                question: "Al iniciar el primer corte horizontal de la lira, observas que el lactosuero sale excesivamente blanquecino y turbio, lo que evidencia que la cuajada está muy débil y se está perdiendo grasa y caseína. ¿Qué medida aplica de inmediato?",
+                options: [
+                    { points: 100, label: "Cicatrización de la Cuajada:", text: "Detener la lira. Dejar reposar la cuajada sin perturbar por 5 minutos para que selle las caras del coágulo, y realizar la posterior agitación de manera muy lenta." },
+                    { points: 50, label: "Salmuera y Drenaje Veloz:", text: "Retirar el 50% del suero lechoso de forma inmediata y agregar salmuera fría al 2% para contraer rápidamente el grano y endurecer la cuajada mecánicamente." },
+                    { points: 0, label: "Agitación Forzada de Lira:", text: "Aumentar rápidamente la velocidad de la agitación mecánica de la lira para terminar de desuerar a fondo y forzar la compactación del grano roto." }
+                ]
+            },
+            {
+                id: 4,
+                topic: "Tema: Contaminación Química por Sanitizante",
+                question: "El operario detecta un ligero olor a cloro residual en la tina antes del llenado con leche fresca, evidenciando un mal enjuague del agente sanitizante. ¿Cómo actúa para asegurar la viabilidad microbiológica del lote?",
+                options: [
+                    { points: 100, label: "Enjuague y Verificación Química:", text: "Postergar el llenado de esa tina, enjuagar con abundante agua potable y verificar la ausencia de trazas con tiras indicadoras de cloro libre." },
+                    { points: 50, label: "Compensación de Enzima Activa:", text: "Proceder con la adición de leche pero aumentar la dosis de cuajo en un 15% para contrarrestar el efecto inhibidor del cloro residual." },
+                    { points: 0, label: "Procesar y Confiar en Pasteurización:", text: "Llenar la tina de inmediato confiando en que el posterior proceso térmico de pasteurización evaporará los trazas de cloro residual." }
+                ]
+            },
+            {
+                id: 5,
+                topic: "Tema: Retención Excesiva de Humedad en Moldeo",
+                question: "Al pesar el queso campesino finalizado, el peso obtenido está un 15% por encima de lo proyectado debido a una retención excesiva de humedad en los granos de cuajada. ¿Qué acción preventiva establece para el siguiente lote?",
+                options: [
+                    { points: 100, label: "Ajuste de Temperatura y Agitación:", text: "Aumentar el tiempo de agitación del grano en tina y elevar ligeramente la temperatura de cocción a 36°C para forzar una deshidratación homogénea." },
+                    { points: 50, label: "Prensado Mecánico Excesivo:", text: "Someter los moldes de queso a un prensado con el doble de peso físico durante dos horas adicionales para forzar la expulsión del suero acumulado." },
+                    { points: 0, label: "Envasado Rápido y Frío:", text: "Envasar al vacío inmediatamente y mantener el queso a 2°C para congelar el agua libre y evitar que se manifieste sinéresis tardía." }
+                ]
+            }
+        ];
+
+        // Función para barajar elementos (Fisher-Yates)
+        function shuffleArray(array) {
+            let currentIndex = array.length, randomIndex;
+            while (currentIndex !== 0) {
+                randomIndex = Math.floor(Math.random() * currentIndex);
+                currentIndex--;
+                [array[currentIndex], array[randomIndex]] = [array[randomIndex], array[currentIndex]];
+            }
+            return array;
+        }
+
+        // Variable para controlar qué escenario se está mostrando actualmente (0 a 4)
+        let activeScenarioIndex = 0;
+        let shuffledScenarios = [];
+
+        // Generar y renderizar los escenarios barajados dinámicamente
+        function initializeScenarios() {
+            // Barajamos el orden de los escenarios
+            shuffledScenarios = shuffleArray([...originalScenarios]);
+
+            const container = document.getElementById('dynamic-scenarios-container');
+            container.innerHTML = ''; // Limpiamos contenedor
+
+            shuffledScenarios.forEach((scen, index) => {
+                // Barajamos las opciones internas de cada escenario para evitar que queden en el mismo orden (A, B, C)
+                const shuffledOptions = shuffleArray([...scen.options]);
+
+                const card = document.createElement('div');
+                card.id = `scenario-card-${index}`;
+                // Solo el primer escenario inicia visible, los demás ocultos
+                card.className = `bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-4 ${index === 0 ? 'block' : 'hidden'}`;
+
+                card.innerHTML = `
+                    <div class="flex justify-between items-center border-b border-slate-200 pb-2">
+                        <span class="text-xs font-bold text-emerald-700 uppercase tracking-widest block">Escenario ${index + 1} de 5</span>
+                        <span class="text-xs font-medium text-slate-500">${scen.topic}</span>
+                    </div>
+                    <h4 class="text-base font-bold text-slate-800 leading-snug">${scen.question}</h4>
+                    <div class="grid grid-cols-1 gap-3" id="options-group-${index}">
+                        ${shuffledOptions.map((opt, optIdx) => {
+                            // Generamos letra dinámica para la visualización ordenada
+                            const letter = String.fromCharCode(65 + optIdx); // A, B, C
+                            return `
+                                <button onclick="selectDecision(${index}, ${opt.points}, ${scen.id}, this)" class="decision-btn-${index} text-left p-4 border border-slate-200 rounded-xl bg-white hover:bg-slate-50 font-medium text-sm transition-all focus:outline-none flex items-start justify-between w-full gap-4">
+                                    <span><strong>${letter}. ${opt.label}</strong> ${opt.text}</span>
+                                    <span class="decision-marker-${index} flex-shrink-0"></span>
+                                </button>
+                            `;
+                        }).join('')}
+                    </div>
+                    <!-- Contenedor del Feedback inmediato -->
+                    <div id="decision-feedback-${index}" class="hidden p-4 rounded-xl text-xs leading-relaxed border"></div>
+                    <!-- Botón para avanzar de forma secuencial -->
+                    <div class="flex justify-end hidden" id="next-scen-btn-container-${index}">
+                        ${index < 4 ? `
+                            <button onclick="showNextScenario(${index + 1})" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2.5 rounded-xl text-xs flex items-center gap-1.5 transition-all shadow shadow-emerald-200">
+                                Siguiente Escenario
+                                <i data-lucide="chevrons-right" class="w-4 h-4"></i>
+                            </button>
+                        ` : `
+                            <span class="bg-emerald-100 text-emerald-800 font-bold px-3 py-1.5 rounded-lg text-xs flex items-center gap-1">
+                                <i data-lucide="check-circle" class="w-4 h-4"></i>
+                                Evaluación de Toma de Decisiones Completa
+                            </span>
+                        `}
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+            
+            // Creamos los iconos Lucide para el contenido recién inyectado
+            lucide.createIcons();
+        }
+
+        // LÓGICA DE LA EVALUACIÓN DE TOMA DE DECISIONES (MICRO 3)
+        function selectDecision(scenIndex, points, scenarioId, selectedButton) {
+            // Actualizar la puntuación acumulada de decisiones
+            decisionScore += points;
+            document.getElementById('decision-score-display').innerText = decisionScore;
+
+            // Conseguir los botones específicos de este escenario
+            const buttons = document.querySelectorAll(`.decision-btn-${scenIndex}`);
+            const feedbackContainer = document.getElementById(`decision-feedback-${scenIndex}`);
+            const nextBtnContainer = document.getElementById(`next-scen-btn-container-${scenIndex}`);
+
+            buttons.forEach(btn => {
+                btn.disabled = true; // Deshabilitar todos los botones del escenario actual
+                
+                // Si es el botón que seleccionó el usuario, le añadimos el marcador correspondiente
+                if (btn === selectedButton) {
+                    const marker = btn.querySelector(`.decision-marker-${scenIndex}`);
+                    if (points === 100) {
+                        btn.classList.add('border-emerald-500', 'bg-emerald-50/70', 'text-emerald-950');
+                        marker.innerHTML = `<i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-600"></i>`;
+                    } else if (points === 50) {
+                        btn.classList.add('border-amber-500', 'bg-amber-50/70', 'text-amber-950');
+                        marker.innerHTML = `<i data-lucide="alert-circle" class="w-5 h-5 text-amber-600"></i>`;
+                    } else {
+                        btn.classList.add('border-red-500', 'bg-red-50/70', 'text-red-950');
+                        marker.innerHTML = `<i data-lucide="x-circle" class="w-5 h-5 text-red-600"></i>`;
+                    }
+                }
+            });
+
+            // Configurar y mostrar el cuadro de feedback según la respuesta elegida y el escenario ID original
+            const feedbackText = decisionFeedback[scenarioId][points];
+            feedbackContainer.innerHTML = feedbackText;
+            feedbackContainer.classList.remove('hidden');
+
+            if (points === 100) {
+                feedbackContainer.className = "p-4 rounded-xl text-xs leading-relaxed border bg-emerald-50 border-emerald-200 text-emerald-900";
+            } else if (points === 50) {
+                feedbackContainer.className = "p-4 rounded-xl text-xs leading-relaxed border bg-amber-50 border-amber-200 text-amber-900";
+            } else {
+                feedbackContainer.className = "p-4 rounded-xl text-xs leading-relaxed border bg-red-50 border-red-200 text-red-900";
+            }
+
+            // Mostrar el flujo secuencial de avance
+            nextBtnContainer.classList.remove('hidden');
+
+            // Si llegamos al último escenario, habilitamos el botón de finalizar Micro 3 hacia Micro 4
+            if (scenIndex === 4) {
+                const btnDone = document.getElementById('btn-practice-done');
+                btnDone.className = "bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3 rounded-xl shadow-md hover:shadow-lg transition-all flex items-center gap-2 group";
+                btnDone.disabled = false;
+            }
+
+            lucide.createIcons();
+        }
+
+        // Pasar de forma secuencial al próximo escenario
+        function showNextScenario(nextIndex) {
+            // Ocultamos el escenario anterior
+            document.getElementById(`scenario-card-${nextIndex - 1}`).classList.add('hidden');
+            
+            // Mostramos el escenario actual
+            const nextCard = document.getElementById(`scenario-card-${nextIndex}`);
+            nextCard.classList.remove('hidden');
+            nextCard.scrollIntoView({ behavior: 'smooth' });
+        }
+
+
+        // Al iniciar, cargamos los escenarios dinámicos, iconos y actualizamos la tina quesera inicial
+        window.onload = function() {
+            lucide.createIcons();
+            updateSimulation();
+            updateProgress();
+            initializeScenarios(); // Inicializar y barajar escenarios del Micro 3
+        };
+
+        // Enrutador interno para navegar entre las secciones (Single Page App)
+        function goToStep(stepId) {
+            // Ocultamos todas las secciones
+            document.getElementById('micro1').classList.add('hidden');
+            document.getElementById('micro2').classList.add('hidden');
+            document.getElementById('micro3').classList.add('hidden');
+            document.getElementById('micro4').classList.add('hidden');
+
+            // Mostramos la sección seleccionada
+            document.getElementById(stepId).classList.remove('hidden');
+
+            // Escalado del progreso por fase navegada
+            if (stepId === 'micro1') progress = 10;
+            if (stepId === 'micro2') progress = 35;
+            if (stepId === 'micro3') progress = 70;
+            if (stepId === 'micro4') progress = 90;
+
+            updateProgress();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Control de pestañas de teoría en el Micro 2
+        function switchTab(tabNum) {
+            // Ocultar todos los paneles
+            document.getElementById('tab-panel-1').classList.add('hidden');
+            document.getElementById('tab-panel-2').classList.add('hidden');
+            document.getElementById('tab-panel-3').classList.add('hidden');
+
+            // Resetear estilos de todos los botones
+            for(let i=1; i<=3; i++) {
+                let btn = document.getElementById('tab-btn-' + i);
+                btn.className = "flex-1 py-3 px-4 text-sm font-semibold text-center border-b-2 border-transparent text-slate-500 hover:text-slate-700 hover:bg-slate-100/50 focus:outline-none";
+                btn.setAttribute('aria-selected', 'false');
+            }
+
+            // Activar pestaña y panel actual
+            document.getElementById('tab-panel-' + tabNum).classList.remove('hidden');
+            let activeBtn = document.getElementById('tab-btn-' + tabNum);
+            activeBtn.className = "flex-1 py-3 px-4 text-sm font-semibold text-center border-b-2 border-emerald-600 text-emerald-700 bg-white focus:outline-none";
+            activeBtn.setAttribute('aria-selected', 'true');
+        }
+
+        // Simulación Dinámica de Tina Quesera (Control de Calidad)
+        function updateSimulation() {
+            const temp = parseInt(document.getElementById('temp-control').value);
+            const ph = parseFloat(document.getElementById('ph-control').value);
+            const flocTime = parseInt(document.getElementById('floc-time').value);
+
+            // Actualizar interfaz con valores seleccionados
+            document.getElementById('temp-display').innerText = temp + "°C";
+            document.getElementById('ph-display').innerText = ph;
+
+            // Recalcular Tiempos de Corte recomendados usando la fórmula empírica
+            const fc = 3.0;
+            const tCorte = flocTime * fc;
+            document.getElementById('calc-corte-time').innerText = tCorte + " min";
+
+            // Control de lógicas de calidad cruzadas
+            const statusCard = document.getElementById('status-card');
+            const statusIcon = document.getElementById('status-icon-container');
+            const statusText = document.getElementById('status-text');
+            const statusDesc = document.getElementById('status-description');
+            const solidsLoss = document.getElementById('calc-solids-loss');
+
+            // Evaluar combinaciones fisicoquímicas
+            if (temp >= 32 && temp <= 35 && ph >= 6.4 && ph <= 6.6) {
+                // Estado Óptimo
+                statusCard.className = "p-5 rounded-2xl text-white text-center space-y-3 bg-emerald-600 border border-emerald-500";
+                statusIcon.innerHTML = `<i data-lucide="check-circle" class="w-10 h-10 mx-auto text-yellow-300"></i>`;
+                statusText.innerText = "COÁGULO PERFECTO";
+                statusDesc.innerText = "La leche coagula en condiciones óptimas. Rendimiento máximo de caseína y excelente firmeza para el corte.";
+                solidsLoss.innerText = "Mínima (<0.2%)";
+                solidsLoss.className = "text-xs font-black text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded";
+            } 
+            else if ((temp < 30 || temp > 39) || (ph < 6.0 || ph > 7.0)) {
+                // Estado Crítico / Fallo de Proceso
+                statusCard.className = "p-5 rounded-2xl text-white text-center space-y-3 bg-red-600 border border-red-500";
+                statusIcon.innerHTML = `<i data-lucide="alert-octagon" class="w-10 h-10 mx-auto text-white animate-bounce"></i>`;
+                statusText.innerText = "COÁGULO INVÁLIDO";
+                statusDesc.innerText = "La enzima se ha desnaturalizado o la acidez no permite la unión de micelas. El cuajo fallará por completo.";
+                solidsLoss.innerText = "Muy Alta (>4.5%)";
+                solidsLoss.className = "text-xs font-black text-red-700 bg-red-50 px-2 py-0.5 rounded";
+            } 
+            else {
+                // Estado Débil / Alerta
+                statusCard.className = "p-5 rounded-2xl text-slate-800 text-center space-y-3 bg-yellow-400 border border-yellow-300";
+                statusIcon.innerHTML = `<i data-lucide="help-circle" class="w-10 h-10 mx-auto text-slate-800 animate-pulse"></i>`;
+                statusText.innerText = "COÁGULO DÉBIL";
+                statusDesc.innerText = "Condiciones aceptables pero no óptimas. Pérdida inminente de sólidos en el lactosuero por cuajada blanda.";
+                solidsLoss.innerText = "Moderada (1.5%)";
+                solidsLoss.className = "text-xs font-black text-amber-700 bg-amber-50 px-2 py-0.5 rounded";
+            }
+
+            lucide.createIcons();
+        }
+
+        // Gestión del Cuestionario y Preguntas (Micro 4)
+        function answerQuestion(qNum, selectedOpt) {
+            if (selectedAnswers[qNum] !== null) return; // Impedir doble selección de la misma pregunta
+            
+            selectedAnswers[qNum] = selectedOpt;
+            const correctOpt = correctAnswers[qNum];
+            let buttons = [];
+
+            if (qNum === 1) buttons = document.querySelectorAll('.option-btn');
+            if (qNum === 2) buttons = document.querySelectorAll('.option-btn-2');
+            if (qNum === 3) buttons = document.querySelectorAll('.option-btn-3');
+
+            buttons.forEach(btn => {
+                const optText = btn.querySelector('span').innerText;
+                const optLetter = optText.trim().substring(0,1);
+                const marker = btn.querySelector('[class^="status-marker"]');
+
+                if (optLetter === correctOpt) {
+                    btn.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-800');
+                    marker.innerHTML = `<i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-600"></i>`;
+                } else if (optLetter === selectedOpt) {
+                    btn.classList.add('border-red-500', 'bg-red-50', 'text-red-800');
+                    marker.innerHTML = `<i data-lucide="x-circle" class="w-5 h-5 text-red-600"></i>`;
+                }
+                btn.disabled = true;
+            });
+
+            // Procesar Puntos del Sistema de Gamificación
+            if (selectedOpt === correctOpt) {
+                score += 100;
+            }
+
+            // Control de Flujo de Cuestionario (Transición ordenada de preguntas)
+            setTimeout(() => {
+                if (qNum === 1) {
+                    document.getElementById('q2-container').classList.remove('hidden');
+                    document.getElementById('q2-container').scrollIntoView({ behavior: 'smooth' });
+                } else if (qNum === 2) {
+                    document.getElementById('q3-container').classList.remove('hidden');
+                    document.getElementById('q3-container').scrollIntoView({ behavior: 'smooth' });
+                } else if (qNum === 3) {
+                    progress = 100;
+                    updateProgress();
+                    // Al completar, mostramos el modal adaptado según el puntaje (cero alertas del navegador)
+                    showInsigniaModal(score);
+                }
+            }, 1000);
+
+            lucide.createIcons();
+        }
+
+        // Actualizar barra de progreso superior
+        function updateProgress() {
+            const bar = document.getElementById('global-progress');
+            const text = document.getElementById('progress-text');
+            bar.style.width = progress + "%";
+            text.innerText = progress + "%";
+            document.getElementById('progress-bar-container').setAttribute('aria-valuenow', progress);
+        }
+
+        // Activación del Modal Dinámico de Evaluación
+        function showInsigniaModal(finalScore) {
+            const modal = document.getElementById('insignia-modal');
+            const glow = document.getElementById('modal-glow');
+            const badgeContainer = document.getElementById('modal-badge-container');
+            const icon = document.getElementById('modal-icon');
+            const subtitle = document.getElementById('modal-subtitle');
+            const title = document.getElementById('modal-title');
+            const description = document.getElementById('modal-description');
+            const scoreBadge = document.getElementById('modal-score-badge');
+            const scoreText = document.getElementById('modal-score-text');
+
+            // Calculamos el puntaje global de ambas pruebas combinadas (Quiz final + Toma de decisiones)
+            const combinedScore = finalScore + decisionScore;
+
+            if (finalScore === 300 && decisionScore === 500) {
+                // Caso: Puntaje perfecto en todo
+                glow.className = "absolute inset-0 bg-yellow-400 rounded-full blur-lg opacity-40 animate-pulse";
+                badgeContainer.className = "relative bg-gradient-to-tr from-yellow-500 to-amber-300 text-white p-5 rounded-full border-4 border-white shadow-xl";
+                icon.setAttribute('data-lucide', 'award');
+                subtitle.innerText = "¡Excelente Trabajo!";
+                subtitle.className = "text-xs font-bold text-amber-600 uppercase tracking-widest block";
+                title.innerText = "Supervisor Maestro de Calidad Láctea";
+                description.innerText = "Has respondido con la máxima precisión teórica y destreza operativa. Has dominado por completo los factores fisicoquímicos del desuerado de quesos frescos.";
+                scoreBadge.className = "bg-amber-50 p-3 rounded-lg border border-amber-100 flex items-center justify-center gap-2 text-xs font-bold text-amber-800";
+                scoreText.innerText = `Puntaje Total Combinado: ${combinedScore} / 800 Pts`;
+            } else {
+                // Caso: Puntaje parcial
+                glow.className = "absolute inset-0 bg-blue-400 rounded-full blur-lg opacity-30";
+                badgeContainer.className = "relative bg-gradient-to-tr from-blue-500 to-indigo-400 text-white p-5 rounded-full border-4 border-white shadow-xl";
+                icon.setAttribute('data-lucide', 'book-open');
+                subtitle.innerText = "Taller Finalizado";
+                subtitle.className = "text-xs font-bold text-blue-600 uppercase tracking-widest block";
+                title.innerText = "Estudio Técnico en Progreso";
+                description.innerText = "Has terminado el cuestionario. Te sugerimos revisar las variables críticas de tina y el cálculo del Factor de Corte para obtener la insignia de excelencia en la producción de quesos frescos.";
+                scoreBadge.className = "bg-blue-50 p-3 rounded-lg border border-blue-100 flex items-center justify-center gap-2 text-xs font-bold text-blue-800";
+                scoreText.innerText = `Puntaje Total Combinado: ${combinedScore} / 800 Pts`;
+            }
+
+            modal.classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('insignia-modal');
+            modal.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
